@@ -1,0 +1,67 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-wheel-metadata/
+*.pyo
+*.pyd
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Data (raw CSV files — deben descargarse desde Kaggle) ─────────────────────
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.hdf5
+*.zip
+
+# ── Checkpoints / modelos entrenados ──────────────────────────────────────────
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# ── Logs y resultados ─────────────────────────────────────────────────────────
+logs/
+runs/
+*.log
+wandb/
+mlruns/
+
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── IDEs ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Misceláneo ─────────────────────────────────────────────────────────────────
+.env
+.cache/
+tmp/
+temp/
